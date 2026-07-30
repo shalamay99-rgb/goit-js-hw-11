@@ -1,6 +1,14 @@
 import iziToast from 'izitoast';
 import { getImagesByQuery } from './js/pixabay-api';
 
+import {
+  createGallery,
+  clearGallery,
+  showLoader,
+  hideLoader,
+} from './js/render-functions.js';
+
+
 const form = document.querySelector('.form');
 
 form.addEventListener('submit', event => {
@@ -37,9 +45,4 @@ form.addEventListener('submit', event => {
     });
 });
 
-import {
-  createGallery,
-  clearGallery,
-  showLoader,
-  hideLoader,
-} from './js/render-functions.js';
+
